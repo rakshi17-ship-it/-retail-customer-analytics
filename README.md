@@ -26,6 +26,7 @@ The analysis combines Python, SQL and Power BI to transform raw transactional da
 
 ---
 
+![Sales Overview Dashboard](dashboard/1-Sales%20overview.webp)
 ## 🛠️ Tools and Technologies
 
 | Tool | Purpose |
@@ -202,6 +203,8 @@ This page provides an overview of business performance and helps identify major 
 
 ## Page 2 — Customer Segmentation
 
+![Customer Segmentation Dashboard](dashboard/2-Customer%20segmentation.webp)
+
 This page focuses on customer value, purchasing behaviour and RFM-based customer segmentation.
 
 ### Key Metrics
@@ -308,6 +311,7 @@ RFM analysis is a customer segmentation technique that evaluates purchasing beha
 ---
 
 # 🔁 Cohort Retention Analysis
+![Customer Behaviour and Retention Dashboard](dashboard/3-Cohort%20rentention.webp)
 
 Cohort analysis groups customers according to their first observed purchase month and tracks how many return in subsequent months.
 
