@@ -1,0 +1,9 @@
+segment,customer_count,avg_recency,avg_frequency,avg_monetary,gross_revenue,total_returns,adjusted_revenue,customer_share_pct,recommendation
+Needs Attention,915,74.45,1.48,521.33,490702.27,13689.56,477012.71,21.09,Send personalized product recommendations
+Champions,894,12.51,11.6,6110.15,5631565.15,169091.69,5462473.46,20.61,VIP rewards and exclusive offers
+At-Risk Customers,814,156.35,3.07,1130.15,1005923.31,85977.37,919945.94,18.76,Run personalized re-engagement campaigns
+Hibernating Customers,594,279.68,1.0,257.49,156781.41,3834.95,152946.46,13.69,Offer targeted win-back promotions
+Potential Loyalists,474,16.59,2.42,837.32,573687.17,176799.33,396887.84,10.93,Encourage frequent purchases
+Loyal Customers,398,39.11,5.81,2032.92,868073.99,58971.53,809102.46,9.17,Introduce loyalty and referral programmes
+New Customers,228,19.07,1.0,321.84,73742.98,363.29,73379.69,5.26,Provide welcome and second-purchase offers
+Non-Positive Net Spend,21,152.86,1.14,-134.19,86732.61,89550.51,-2817.9,0.48,Review returns and transaction adjustments
